@@ -1,9 +1,7 @@
-
+![COELHO - Android Applications](file_00000000c5688210918c86181fd4141a.png)
 COELHO
 
 Independent Android Applications
-
-"COELHO - Android Applications" (file_00000000c5688210918c86181fd4141a.png)
 
 Technology. Simplicity. Independence.
 
