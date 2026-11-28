@@ -1,4 +1,4 @@
-![COELHO - Android Applications](coelho_logo_full_square.jpg)
+![COELHO - Android Applications](file_00000000c5688210918c86181fd4141a.png)
 # COELHO
 
 ### Independent Android Applications
