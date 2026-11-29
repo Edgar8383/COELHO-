@@ -15,7 +15,9 @@ Our mission is to develop applications and games that respect users, prioritize 
 Our Applications
 
 1. Arkanoid
-![Arkanoid Gameplay](Screenshot_2026-11-29-12-50-16-789_com.minimal.arkanoid.jpg)
+<p align="center">
+  <img src="Screenshot_2026-11-29-12-50-16-789_com.minimal.arkanoid.jpg" width="300" alt="Arkanoid Gameplay">
+</p>
 Status: Available
 
 A classic brick-breaker arcade game with a minimalist AMOLED-inspired design.
