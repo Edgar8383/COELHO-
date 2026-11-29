@@ -1,35 +1,57 @@
-![COELHO - Android Applications](file_00000000c5688210918c86181fd4141a.png)
 COELHO
 
 Independent Android Applications
+
+"COELHO - Android Applications" (file_00000000c5688210918c86181fd4141a.png)
 
 Technology. Simplicity. Independence.
 
 COELHO is an independent Android applications brand focused on creating useful, practical and accessible mobile applications.
 
-Our goal is to develop applications that respect users, prioritize functionality and offer a clean experience.
+Our mission is to develop applications and games that respect users, prioritize functionality and offer a clean experience.
 
 ---
 
 Our Applications
 
-Money Tracker
+1. Arkanoid
+
+Status: Available
+
+A classic brick-breaker arcade game with a minimalist AMOLED-inspired design.
+
+- Platform: Android
+- Format: APK
+- Distribution: Free
+- Display: Fullscreen
+- Design: Dark AMOLED
+- Developer: COELHO
+
+Download: APK release coming soon.
+
+---
+
+2. Money Tracker
+
+Status: In Development
 
 A personal finance application designed to help users manage income, expenses and monthly budgets.
 
-Status: In Development
+---
 
-Mazda Start
+3. Mazda Start
+
+Status: In Development
 
 A minimalist driving companion inspired by Mazda design, featuring trip tracking and daily distance records.
 
-Status: In Development
+---
 
-Warzone META
+4. Warzone META
+
+Status: In Development
 
 A companion application for Call of Duty: Warzone, featuring weapon statistics, meta builds and weapon categories.
-
-Status: In Development
 
 ---
 
@@ -53,13 +75,19 @@ Each project will clearly identify its distribution model.
 
 Support COELHO
 
-If you find our applications useful, you can support development through voluntary donations.
+If you find our applications useful, you can support independent development through voluntary donations.
 
-Donations are optional and do not unlock essential features.
+Donations are entirely optional and will never be required to access essential features.
 
-Contact
+Updates & Downloads
 
-For questions, suggestions or support, please use the GitHub repository.
+Official application releases will be published through this GitHub repository.
+
+Always download applications from official COELHO release pages.
+
+Contact & Support
+
+For questions, suggestions, bug reports or support, please use the GitHub repository.
 
 ---
 
