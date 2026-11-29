@@ -2,7 +2,7 @@ COELHO
 
 Independent Android Applications
 
-![COELHO - Android Applications](file_00000000c5688210918c86181fd4141a.png)
+"COELHO - Android Applications" (file_00000000c5688210918c86181fd4141a.png)
 
 Technology. Simplicity. Independence.
 
@@ -15,10 +15,10 @@ Our mission is to develop applications and games that respect users, prioritize 
 Our Applications
 
 1. Arkanoid
+
 <p align="center">
   <img src="Screenshot_2026-11-29-12-50-16-789_com.minimal.arkanoid.jpg" width="300" alt="Arkanoid Gameplay">
-</p>
-Status: Available
+</p><badge>Available</badge>
 
 A classic brick-breaker arcade game with a minimalist AMOLED-inspired design.
 
@@ -29,7 +29,7 @@ A classic brick-breaker arcade game with a minimalist AMOLED-inspired design.
 - Design: Dark AMOLED
 - Developer: COELHO
 
-[**Download Arkanoid 1.0.0 (Android APK)**](https://github.com/Edgar8383/COELHO-/releases/latest)
+"Download Arkanoid 1.0.0 (Android APK)" (https://github.com/Edgar8383/COELHO-/releases/latest)
 
 ---
 
@@ -53,7 +53,7 @@ A minimalist driving companion inspired by Mazda design, featuring trip tracking
 
 Status: In Development
 
-A companion application rfor Call of Duty: Warzone, featuring weapon statistics, meta builds and weapon categories.
+A companion application for Call of Duty: Warzone, featuring weapon statistics, meta builds and weapon categories.
 
 ---
 
@@ -66,6 +66,8 @@ Our Principles
 - Respect for user privacy.
 - Continuous improvement.
 
+---
+
 Open Source & Distribution
 
 COELHO follows a mixed distribution model:
@@ -75,11 +77,19 @@ COELHO follows a mixed distribution model:
 
 Each project will clearly identify its distribution model.
 
+---
+
 Support COELHO
 
 If you find our applications useful, you can support independent development through voluntary donations.
 
+Every contribution helps us create and improve free Android applications.
+
+"Support COELHO on Ko-fi" (https://ko-fi.com/coelhoapp)
+
 Donations are entirely optional and will never be required to access essential features.
+
+---
 
 Updates & Downloads
 
@@ -87,16 +97,9 @@ Official application releases will be published through this GitHub repository.
 
 Always download applications from official COELHO release pages.
 
+---
+
 Contact & Support
-Support COELHO
-
-If you enjoy our apps and games, you can support independent development with a voluntary donation.
-
-Every contribution helps us create and improve free Android applications.
-
-"Support COELHO on Ko-fi" (https://ko-fi.com/coelhoapp)
-
-Thank you for your support!
 
 For questions, suggestions, bug reports or support, please use the GitHub repository.
 
