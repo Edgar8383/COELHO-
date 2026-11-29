@@ -24,7 +24,7 @@ A classic brick-breaker arcade game with a minimalist AMOLED-inspired design.
 - Design: Dark AMOLED
 - Developer: COELHO
 
-"Download Arkanoid 1.0.0 (Android APK)" (https://github.com/Edgar8383/COELHO-/releases/latest)
+"Download Arkanoid 1.0.1 (Android APK)" (https://github.com/Edgar8383/COELHO-/releases/latest)
 
 ---
 
