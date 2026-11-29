@@ -53,7 +53,7 @@ A minimalist driving companion inspired by Mazda design, featuring trip tracking
 
 Status: In Development
 
-A companion application for Call of Duty: Warzone, featuring weapon statistics, meta builds and weapon categories.
+A companion application rfor Call of Duty: Warzone, featuring weapon statistics, meta builds and weapon categories.
 
 ---
 
@@ -88,6 +88,15 @@ Official application releases will be published through this GitHub repository.
 Always download applications from official COELHO release pages.
 
 Contact & Support
+Support COELHO
+
+If you enjoy our apps and games, you can support independent development with a voluntary donation.
+
+Every contribution helps us create and improve free Android applications.
+
+"Support COELHO on Ko-fi" (https://ko-fi.com/coelhoapp)
+
+Thank you for your support!
 
 For questions, suggestions, bug reports or support, please use the GitHub repository.
 
